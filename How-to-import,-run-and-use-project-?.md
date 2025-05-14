@@ -48,7 +48,7 @@ You can create a new stack based on the **Portainer-Helper** template by going t
 Set up the name of your stack, the Acces Control, and press **Deploy Stack**.
 
 ## Not from Portainer
-### If you cloned the repository locally : 
+### If you cloned the repository locally
 1. With CMD go in directory ```cd /path/to/repo```
 2. Modify in the **docker-compose.yml** file the volume that you want to monitor.
 Here is an example of the synthax : 
@@ -71,7 +71,7 @@ volumes:
 ```
 3. Run ```docker-compose up```
 
-### If you want to use the Docker Hub image :
+### If you want to use the Docker Hub image
 1. In a new directory create the ```docker-compose.yml``` file.
 2. Past in the following content : 
 ```
