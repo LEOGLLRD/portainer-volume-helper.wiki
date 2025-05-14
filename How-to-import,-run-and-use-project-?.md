@@ -94,8 +94,31 @@ volumes:
     name: "your-volume"
     external: true
 ```
-3. Change the "**your-volume**" value with the volume you want to use. (You can refer to the example given in the [Previous Section](###if-you-want-use-the-docker-hub-image).
+3. Change the "**your-volume**" value with the volume you want to use. (You can refer to the example given in the [Previous Section](#if-you-cloned-the-repository-locally).
 
-
+4. Run ```docker-compose up```
 ***
 # How to use 
+## Not from Portainer 
+Once your container is running you need to find the mapped ports. 
+In order to find them, you can get them with the command : ```docker port <container-name>```
+You should get an answer like : 
+<br>
+```
+22/tcp -> IPADDRESS:<SSH-PORT>
+8000/tcp -> IPADDRESS:<DJANGO-PORT>
+```
+To connect to your Toolbox you just need to past the **IPADDRESS:<DJANGO-PORT>** in your web browser. 
+<br>
+You should get this page : 
+<br>
+<img width="1258" alt="image" src="https://github.com/user-attachments/assets/2d8a34dd-d685-40a5-a23a-e2ceee89c13e" />
+
+It's the securised connection page. It's waiting for a SSH Private Key file. Your private key can be found at the root of the mounted volume path. \
+It's named "**.dockerToolboxKey**". This file is used to connect to the main page of your Toolbox, and as a private key of the SSH server running in the same container. <br> <br>
+**THIS KEY IS PRIVATE, AND YOU MUST NOT SHARE IT TO OTHER PEOPLE, OR AT LEAST PEOPLE YOU TRUST !**
+
+Once you enquire your private key you should get this page : 
+<br><br>
+<img width="1259" alt="image" src="https://github.com/user-attachments/assets/03b7067e-a3a1-4eaa-9755-aa175b38e035" />
+And you can now start to use your Toolbox ! Please refer to the []() section to see what you can do with this Toolbox.
