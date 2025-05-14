@@ -99,7 +99,8 @@ volumes:
 4. Run ```docker-compose up```
 ***
 # How to use 
-## Not from Portainer 
+## Find the ports
+### Not from Portainer 
 Once your container is running you need to find the mapped ports. 
 In order to find them, you can get them with the command : ```docker port <container-name>```
 You should get an answer like : 
@@ -108,7 +109,17 @@ You should get an answer like :
 22/tcp -> IPADDRESS:<SSH-PORT>
 8000/tcp -> IPADDRESS:<DJANGO-PORT>
 ```
-To connect to your Toolbox you just need to past the **IPADDRESS:<DJANGO-PORT>** in your web browser. 
+### From Portainer
+In Portainer, the mapped ports can be found on the Stack page.
+<br>
+To get into it go to **Stacks**, and click on your stack's name.
+You should get a page like this : (it may be a bit different depending on the version you use)
+<br><br>
+![image](https://github.com/user-attachments/assets/4f190b02-2800-4ab8-8d7e-1293daef9a2b)
+You can find the mapped ports in the **Published Ports** column.
+
+## Connection
+To connect to your Toolbox you just need to past the address corresponding to the 8000 port in your web browser. 
 <br>
 You should get this page : 
 <br>
