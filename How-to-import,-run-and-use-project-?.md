@@ -94,7 +94,7 @@ volumes:
     name: "your-volume"
     external: true
 ```
-3. Change the "**your-volume**" value with the volume you want to use. (You can refer to the example given in the [Previous Section](#if-you-want-use-the-docker-hub-image).
+3. Change the "**your-volume**" value with the volume you want to use. (You can refer to the example given in the [Previous Section](###if-you-want-use-the-docker-hub-image).
 
 
 ***
