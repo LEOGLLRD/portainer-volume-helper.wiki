@@ -37,7 +37,9 @@ You can easily move files and folders by simply dragging and dropping them into 
 
 # SSH Server
 The Toolbox provide a SSH server. To connect in SSH to this server you must use the private key provide at the root of the mounted volume.
-To connect you need the host address and the mapped SSH port. Both of them can be found in Portainer in the **Published Ports** column corresponding to the Toolbox container. If you don't use Portainer you can find them with ```docker port <container-name>```.
+To connect you need the host address and the mapped SSH port. Both of them can be found in Portainer in the **Published Ports** column corresponding to the Toolbox container. 
+<br>
+If you don't use Portainer you can find them with ```docker port <container-name>```.
 <br>
 It should return something like this : 
 <br>
